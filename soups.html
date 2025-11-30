@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Delish — Classic Pancakes</title>
+  <link rel="stylesheet" href="style1.css" />
+  <!-- Optional: Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    
+</head>
+<body>
+ 
+    <div class="soups-page" id="soups-page">
+    <h1 class="TOP-HEADING">SOUPS</h1>
+
+    <div class="container">
+        <div class="row">
+
+            <!-- CHICKEN STEW WITH POTATOES -->
+            <div class="col-lg-6">
+                <div class="starter-card d-flex flex-row">
+                    <img src="https://www.shutterstock.com/image-photo/chicken-stew-potato-carrot-red-600nw-2169632215.jpg"
+                         class="starter-image" alt="Chicken Stew with Potatoes">
+                    <div>
+                        <h2 class="starter-heading">CHICKEN STEW WITH POTATOES</h2>
+
+                        <a href="chicken-stew-potatoes.html" class="starter-button">
+                            View recipe
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SUAN LA FEN -->
+            <div class="col-lg-6">
+                <div class="starter-card d-flex flex-row">
+                    <img src="https://omnivorescookbook.com/wp-content/uploads/2022/03/220308_Suan-La-Fen_1-scaled.jpg"
+                         class="starter-image" alt="Suan La Fen">
+                    <div>
+                        <h2 class="starter-heading">SUAN LA FEN</h2>
+
+                        <a href="suan-la-fen.html" class="starter-button">
+                            View recipe
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VEGETABLE AND SOUR SOUP -->
+            <div class="col-lg-6">
+                <div class="starter-card d-flex flex-row">
+                    <img src="https://iheartumami.com/wp-content/uploads/2021/11/%E9%85%B8%E8%BE%A3%E6%B9%AF.jpg"
+                         class="starter-image" alt="Vegetable and Sour Soup">
+                    <div>
+                        <h2 class="starter-heading">VEGETABLE AND SOUR SOUP</h2>
+
+                        <a href="vegetable-sour-soup.html" class="starter-button">
+                            View recipe
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- INDIAN SPICY TOMATO SOUP -->
+            <div class="col-lg-6">
+                <div class="starter-card d-flex flex-row">
+                    <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2022/11/tomato-soup.jpg"
+                         class="starter-image" alt="Indian Spicy Tomato Soup">
+                    <div>
+                        <h2 class="starter-heading">INDIAN SPICY TOMATO SOUP</h2>
+
+                        <a href="spicy-tomato-soup.html" class="starter-button">
+                            View recipe
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MUSHROOM CHEESE SOUP -->
+            <div class="col-lg-6">
+                <div class="starter-card d-flex flex-row">
+                    <img src="https://sammywongskitchen.com/wp-content/uploads/2021/10/IMG_4428-500x500.jpg"
+                         class="starter-image" alt="Mushroom Cheese Soup">
+                    <div>
+                        <h2 class="starter-heading">MUSHROOM CHEESE SOUP</h2>
+
+                        <a href="mushroom-cheese-soup.html" class="starter-button">
+                            View recipe
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CHICKEN AND SWEETCORN SOUP -->
+            <div class="col-lg-6">
+                <div class="starter-card d-flex flex-row">
+                    <img src="https://www.kitchensanctuary.com/wp-content/uploads/2023/06/Chicken-and-Sweetcorn-Soup-tall-FS.webp"
+                         class="starter-image" alt="Chicken and Sweetcorn Soup">
+                    <div>
+                        <h2 class="starter-heading">CHICKEN AND SWEETCORN SOUP</h2>
+
+                        <a href="chicken-sweetcorn-soup.html" class="starter-button">
+                            View recipe
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <a href="recipie.html" class="back-floating-btn">
+    ← Back to Menu
+</a>
+</div>
+    
+    <script>
+        function openModal(type) {
+            const modalId = type + 'Modal';
+            document.getElementById(modalId).style.display = 'block';
+        }
+
+        function closeModal(type) {
+            const modalId = type + 'Modal';
+            document.getElementById(modalId).style.display = 'none';
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.style.display = 'none';
+            }
+        }
+
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                const modals = document.querySelectorAll('.modal');
+                modals.forEach(modal => {
+                    modal.style.display = 'none';
+                });
+            }
+        });
+    </script>
+
+  </div>
+
+     
+    <script
+      type="text/javascript"
+      src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/js/ccbp-ui-kit.js"
+    ></script> 
+</body>
+</html>

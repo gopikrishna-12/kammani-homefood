@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Delish — Classic Pancakes</title>
+  <link rel="stylesheet" href="style1.css" />
+  <!-- Optional: Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    
+</head>
+<body>
+    <div class="salads-page" id="salads-page">
+    <h1 class="TOP-HEADING">SALADS</h1>
+
+    <div class="container">
+        <div class="row">
+
+            <!-- GREEK SALAD -->
+            <div class="col-lg-6">
+                <div class="starter-card d-flex flex-row">
+                    <img src="https://www.acouplecooks.com/wp-content/uploads/2021/02/Greek-Salad-008.jpg"
+                         class="starter-image" alt="Greek Salad">
+
+                    <div>
+                        <h2 class="starter-heading">GREEK SALAD</h2>
+                        <a href="greek-salad.html" class="starter-button">View recipe</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CAESAR SALAD -->
+            <div class="col-lg-6">
+                <div class="starter-card d-flex flex-row">
+                    <img src="https://hips.hearstapps.com/hmg-prod/images/classic-caesar-salad-1664496700.jpg"
+                         class="starter-image" alt="Caesar Salad">
+
+                    <div>
+                        <h2 class="starter-heading">CAESAR SALAD</h2>
+                        <a href="caesar-salad.html" class="starter-button">View recipe</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MEDITERRANEAN QUINOA SALAD -->
+            <div class="col-lg-6">
+                <div class="starter-card d-flex flex-row">
+                    <img src="https://www.cookingclassy.com/wp-content/uploads/2018/08/quinoa-salad-4.jpg"
+                         class="starter-image" alt="Mediterranean Quinoa Salad">
+
+                    <div>
+                        <h2 class="starter-heading">MEDITERRANEAN QUINOA SALAD</h2>
+                        <a href="quinoa-salad.html" class="starter-button">View recipe</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AVOCADO CHICKPEA SALAD -->
+            <div class="col-lg-6">
+                <div class="starter-card d-flex flex-row">
+                    <img src="https://www.acouplecooks.com/wp-content/uploads/2020/04/Chickpea-Salad-004.jpg"
+                         class="starter-image" alt="Avocado Chickpea Salad">
+
+                    <div>
+                        <h2 class="starter-heading">AVOCADO CHICKPEA SALAD</h2>
+                        <a href="avocado-chickpea-salad.html" class="starter-button">View recipe</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FRUIT & NUT SALAD -->
+            <div class="col-lg-6">
+                <div class="starter-card d-flex flex-row">
+                    <img src="https://www.cookingclassy.com/wp-content/uploads/2019/06/summer-fruit-salad-11.jpg"
+                         class="starter-image" alt="Fruit and Nut Salad">
+
+                    <div>
+                        <h2 class="starter-heading">FRUIT & NUT SALAD</h2>
+                        <a href="fruit-nut-salad.html" class="starter-button">View recipe</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MINT CUCUMBER SALAD -->
+            <div class="col-lg-6">
+                <div class="starter-card d-flex flex-row">
+                    <img src="https://www.cookingclassy.com/wp-content/uploads/2021/07/cucumber-salad-01.jpg"
+                         class="starter-image" alt="Mint Cucumber Salad">
+
+                    <div>
+                        <h2 class="starter-heading">MINT CUCUMBER SALAD</h2>
+                        <a href="mint-cucumber-salad.html" class="starter-button">View recipe</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+   <a href="recipie.html" class="back-floating-btn">
+    ← Back to Menu
+</a>
+</div>
+ 
+    <script>
+        function openModal(type) {
+            const modalId = type + 'Modal';
+            document.getElementById(modalId).style.display = 'block';
+        }
+
+        function closeModal(type) {
+            const modalId = type + 'Modal';
+            document.getElementById(modalId).style.display = 'none';
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.style.display = 'none';
+            }
+        }
+
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                const modals = document.querySelectorAll('.modal');
+                modals.forEach(modal => {
+                    modal.style.display = 'none';
+                });
+            }
+        });
+    </script>
+
+  </div>
+
+     
+    <script
+      type="text/javascript"
+      src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/js/ccbp-ui-kit.js"
+    ></script> 
+</body>
+</html>

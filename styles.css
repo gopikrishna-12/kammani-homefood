@@ -1,0 +1,150 @@
+
+/* Page reset */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  padding:28px;
+  background:var(--bg);
+  font-family:var(--font-sans);
+  color:#222;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* main recipe card */
+.recipe{
+  max-width:var(--max-width);
+  margin:28px auto;
+  background:var(--card-bg);
+  border-radius:var(--radius);
+  padding:20px;
+  box-shadow:var(--shadow);
+  overflow:hidden;
+}
+
+/* title */
+.recipe h1{
+  color:var(--accent);
+  text-transform:uppercase;
+  font-size:28px;
+  margin:6px 0 18px;
+  text-align:center;
+  letter-spacing:1px;
+}
+
+/* media row */
+.media{
+  display:flex;
+  gap:18px;
+  align-items:flex-start;
+  flex-wrap:wrap;
+  margin-bottom:18px;
+}
+
+/* thumbnail */
+.thumb{
+  flex:0 0 260px;
+  height:160px;
+  border-radius:10px;
+  overflow:hidden;
+  background:#eee;
+  box-shadow:0 6px 18px rgba(0,0,0,0.06);
+}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* meta column */
+.meta{
+  flex:1 1 360px;
+  min-width:200px;
+}
+.meta p{margin:0 0 8px;color:var(--muted);line-height:1.45}
+
+/* responsive video */
+.video{
+  border-radius:10px;
+  overflow:hidden;
+  margin-bottom:18px;
+}
+.embed{
+  position:relative;
+  width:100%;
+  padding-bottom:56.25%;
+  height:0;
+}
+.embed iframe{
+  position:absolute;
+  top:0;left:0;width:100%;height:100%;border:0;
+}
+
+/* headings & lists */
+.section-title{
+  font-size:18px;
+  font-weight:700;
+  margin:8px 0;
+  color:#333;
+}
+.ingredients, .method{
+  font-size:17px;
+  line-height:1.75;
+  padding-left:20px;
+  margin:0 0 12px 0;
+}
+
+/* method ordered list */
+.method ol{padding-left:20px}
+
+/* CTA button */
+.cta{
+  display:inline-block;
+  background:var(--accent);
+  color:#fff;
+  padding:10px 14px;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:700;
+  margin-top:8px;
+  box-shadow:0 6px 18px rgba(200,130,20,0.12);
+  transition:transform .16s ease, background .16s;
+}
+.cta:hover{transform:translateY(-3px);background:var(--accent-dark)}
+:root{
+  --accent: #d08900;
+  --accent-dark: #b87600;
+  --bg: #f6f7f9;
+  --card-bg: #ffffff;
+  --muted: #666666;
+  --max-width: 980px;
+  --radius: 12px;
+  --shadow: 0 10px 30px rgba(0,0,0,0.06);
+  --font-sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+
+/* floating back button bottom-right */
+.back{
+  position:fixed;
+  right:22px;
+  bottom:22px;
+  background:var(--accent);
+  color:#fff;
+  padding:12px 18px;
+  border-radius:999px;
+  text-decoration:none;
+  font-weight:700;
+  box-shadow:0 6px 18px rgba(0,0,0,0.12);
+  z-index:9999;
+  transition:transform .18s ease, background .18s;
+}
+.back:hover{transform:translateY(-3px);background:var(--accent-dark)}
+
+/* small animations */
+.recipe{opacity:0;transform:translateY(8px);animation:fadeUp .38s ease forwards .05s}
+@keyframes fadeUp{to{opacity:1;transform:none}}
+
+/* responsive adjustments */
+@media (max-width:720px){
+  .thumb{flex-basis:100%;height:220px}
+  .media{flex-direction:column}
+  body{padding:18px}
+}
